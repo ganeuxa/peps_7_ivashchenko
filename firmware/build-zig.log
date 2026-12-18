@@ -1,0 +1,17 @@
+
+Name         Length
+----         ------
+firmware.elf 131616
+firmware.hex   4363
+firmware.elf 131616
+firmware.hex   4673
+firmware.elf 131616
+firmware.hex   4363
+firmware.elf 131616
+firmware.hex   4467
+
+
+Verified build output: averaging
+Verified build output: common_interrupt
+Verified build output: common_polling
+Verified build output: individual
